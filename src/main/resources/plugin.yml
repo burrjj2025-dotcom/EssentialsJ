@@ -1,0 +1,59 @@
+name: EssentialsJ
+version: '${project.version}'
+main: me.jjonlinux.essentialsj.EssentialsJ
+description: 'Essential commands and features for Paper Minecraft servers in one plugin.'
+author: 'JJonLinux'
+api-version: '1.17'
+commands:
+  tpa:
+    description: Request to teleport to another player.
+    usage: /tpa <player>
+  tpaccept:
+    description: Accept a teleport request.
+    usage: /tpaccept
+  tpdeny:
+    description: Deny a teleport request.
+    usage: /tpdeny
+  spawn:
+    description: Teleport to world spawn.
+    usage: /spawn
+  sethome:
+    description: Set a named home.
+    usage: /sethome <name>
+  home:
+    description: Teleport to a named home.
+    usage: /home <name>
+  delhome:
+    description: Delete one of your named homes.
+    usage: /delhome <name>
+  reload-config:
+    description: Reload EssentialsJ configuration.
+    usage: /reload-config
+    permission: essentialsj.reload
+  bed:
+    description: Teleport to your last bed spawn.
+    usage: /bed
+  hologram:
+    description: Create a text hologram.
+    usage: /hologram <x> <y> <z> <line1>, <line2>, ...
+  delhologram:
+    description: Delete an EssentialsJ hologram at the given coordinates.
+    usage: /delhologram <x> <y> <z>
+  setautolog:
+    description: Add an automatic chat log entry.
+    usage: /setautolog <message> <trigger>
+    permission: essentialsj.setautolog
+  delautolog:
+    description: Delete a matching automatic log entry.
+    usage: /delautolog <message> <trigger>
+    permission: essentialsj.setautolog
+  afk:
+    description: Toggle AFK mode.
+    usage: /afk
+permissions:
+  essentialsj.reload:
+    description: Allows reloading EssentialsJ configuration.
+    default: op
+  essentialsj.setautolog:
+    description: Allows editing Auto Log entries.
+    default: op

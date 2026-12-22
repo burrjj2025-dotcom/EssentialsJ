@@ -1,0 +1,28 @@
+# EssentialsJ configuration
+
+# Maximum number of named homes each player may save.
+homes:
+  max-per-player: 10
+
+# AFK detection uses server-observable player activity.
+AFK:
+  timeout-seconds: 300
+  check-interval-ticks: 100
+
+# Add entries with /setautolog <message> <trigger>. Remove them with /delautolog <message> <trigger>.
+# Triggers: timer=MM:SS, playerjoined-T, playerjoined-E,
+#           playerdied-T, playerdied-E, playerleft
+# ${player.name} is replaced with the relevant player's name.
+# -T sends the message only to the player involved; -E broadcasts it.
+# Timers repeat at the specified interval and broadcast to everyone.
+Auto Log:
+  # Wait this many seconds after a player joins before firing either playerjoined trigger.
+  # This gives the Minecraft client time to finish connecting and become ready for chat.
+  join-delay-seconds: 3
+
+  entries: []
+
+# EssentialsJ holograms are registered by unique ID and world/block coordinates.
+# Do not edit this section manually unless you know what you are changing.
+holograms:
+  entries: []
