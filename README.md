@@ -124,3 +124,12 @@ permission: essentialsj.setautolog
 description: Toggle AFK mode.
 
 usage: /afk
+
+<br>
+<br>
+<br>
+
+# NOTE: 
+
+<br>
+- delautolog doesn't seem to work despite trying to fix it multiple times, I'll have to return to it another day
